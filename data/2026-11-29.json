@@ -1,8 +1,23 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T11:46:23.001529+08:00",
+  "generated_at": "2026-11-29T17:29:56.836657+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "456687495643",
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC Technology",
+      "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "published": "2026-11-29T06:00:02+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧正在解決醫療保健領域最不引人注目的問題之一：員工輪班",
+      "zh_summary": "健康科技公司和醫院正在使用人工智慧來製定員工時間表，並減少臨床醫生花在文書工作上的時間。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "7441c59b5063",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -64,6 +79,7 @@
       "tags": []
     }
   ],
-  "engine": "none",
+  "engine": "keyword + free translate",
+  "translated": "1/1",
   "translate_errors": []
 }
