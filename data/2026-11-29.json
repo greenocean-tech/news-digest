@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T10:35:23.983428+08:00",
+  "generated_at": "2026-11-29T11:46:23.001529+08:00",
   "headline": "",
   "stories": [
     {
@@ -64,7 +64,6 @@
       "tags": []
     }
   ],
-  "engine": "keyword + free translate",
-  "translated": "4/4",
+  "engine": "none",
   "translate_errors": []
 }
