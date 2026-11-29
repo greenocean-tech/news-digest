@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:35:23.983428+08:00",
+  "headline": "",
+  "stories": [
+    {
+      "id": "7441c59b5063",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch AI",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28T20:45:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人類否認克勞德“受過破壞工作的訓練”",
+      "zh_summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "da0dc6110f11",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "source": "TechCrunch AI",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "published": "2026-11-28T17:46:47+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "OpenAI 的新反訴指控蘋果“非法向供應商施壓”",
+      "zh_summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起反訴予以回擊。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "4313ae38c2bc",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "source": "CNBC Technology",
+      "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "published": "2026-11-28T14:00:01+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "人工智慧資料中心的繁榮給美國各地的建築勞動力帶來壓力",
+      "zh_summary": "CNBC 前往德州阿比林，了解人工智慧資料中心建設熱潮如何對當地經濟產生正面和負面的影響。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "3973f080fe72",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "source": "TechCrunch AI",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "published": "2026-11-28T14:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Sakana AI 執行長表示，其本土模型不僅關乎日本國家安全",
+      "zh_summary": "Sakana AI 旨在透過本土人工智慧模式增強日本的產業競爭力。",
+      "why_it_matters": "",
+      "tags": []
+    }
+  ],
+  "engine": "keyword + free translate",
+  "translated": "4/4",
+  "translate_errors": []
+}
