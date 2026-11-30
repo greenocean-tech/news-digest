@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:55:12.588678+08:00",
+  "generated_at": "2026-11-30T12:17:55.173654+08:00",
   "headline": "",
   "stories": [
     {
@@ -94,8 +94,7 @@
       "tags": []
     }
   ],
-  "engine": "keyword + free translate",
-  "translated": "6/6",
+  "engine": "none",
   "translate_errors": [],
   "earnings": {
     "week_start": "2026-11-30",
