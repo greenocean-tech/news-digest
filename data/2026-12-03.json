@@ -1,8 +1,23 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T01:00:33.473855+08:00",
+  "generated_at": "2026-12-03T02:16:32.247093+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "046a8de9f559",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+      "source": "TechCrunch AI",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "published": "2026-12-02T17:02:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Sonar 執行長 Tariq Shaukat 表示，人工智慧軟體工廠仍需要人類幫助",
+      "zh_summary": "“至少在可預見的未來，人類在確保編碼代理擁有正確的信息和正確的上下文方面發揮著巨大的作用。”",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "01182928d9f9",
       "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
@@ -90,21 +105,6 @@
       "importance": 3,
       "zh_title": "OpenAI 向 ChatGPT Plus 推出 Dots 代理",
       "zh_summary": "OpenAI 也更新了 ChatGPT 行動應用程式的設計，帶有有點選項卡",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "0497202c14d6",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "source": "The Verge AI",
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
-      "published": "2026-12-02T14:30:00+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "OpenAI 剛剛將 Dots 的成本每月降低了 80 美元",
-      "zh_summary": "该公司宣布，OpenAI 的 Dots AI 代理将从今天开始在 ChatGPT 的每月 20 美元的 Plus 套餐中提供。 OpenAI 最初在 9 月推出了 Dots，但它們首先在 ChatGPT Pro 級別上提供，起價為每月 100 美元，面向 Business Premium 和 Enterprise 用戶。點",
       "why_it_matters": "",
       "tags": []
     },
@@ -215,11 +215,8 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "14/14",
+  "translated": "1/1",
   "translate_errors": [
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=AI+data+startup+",
-    "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d",
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=The+venture+will",
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=The+legendary+in"
+    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=AI+software+fact"
   ]
 }
