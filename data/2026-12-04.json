@@ -1,8 +1,38 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T18:47:16.194067+08:00",
+  "generated_at": "2026-12-04T19:33:51.572469+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "fdf22b1e0111",
+      "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
+      "published": "2026-12-04T11:26:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "網路安全股票因加密警告而上漲，但這些分析師警告稱，收入成長不會隨之而來",
+      "zh_summary": "對於該公司的分析師來說，網路安全公司基本上已經體驗到了漏洞帶來的收入成長的程度。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "7e06e320dd5c",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
+      "source": "Wired AI",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "published": "2026-12-04T11:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "今年聖誕節人工智慧兒童玩具瀕臨滅絕",
+      "zh_summary": "人工智慧玩具製造商已在亞馬遜退市，很快就會在紐約和加州被禁止，並轉向老年人，因此節日的歡樂氣氛已所剩無幾。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "5b974ba72a0b",
       "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
@@ -139,21 +169,6 @@
       "tags": []
     },
     {
-      "id": "dbd63a1a4d4a",
-      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
-      "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "summary": "AI is coming for encryption, and the fix will be costly.",
-      "published": "2026-12-03T22:26:00+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "駭客可能會竊取您的資料並在數年後解鎖 - 除非發生千年蟲式的技術改革",
-      "zh_summary": "人工智慧即將用於加密，而修復的成本將是高昂的。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "a368a7e191a0",
       "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
       "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
@@ -180,21 +195,6 @@
       "importance": 3,
       "zh_title": "Cognition 估值在達到 $48B 後僅 3 個月就達到 $78B",
       "zh_summary": "2026 年，每隔幾個月，Cognition 就會以巨大的估值飛躍籌集一輪巨額資金。該公司表示其年化收入運行速度目前為 14 億美元。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "70f5f89e547a",
-      "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-      "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
-      "published": "2026-12-03T21:33:00+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "美光科技的股票現已被「買入」——高盛對晶片產業的更多新看漲評級",
-      "zh_summary": "高盛分析師認為，美光科技的股價遭受了不公平的下跌，但他對希捷股價持更謹慎的看法。",
       "why_it_matters": "",
       "tags": []
     },
@@ -245,9 +245,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "4/4",
-  "translate_errors": [
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=ChatGPT-maker+Op",
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=AI-Generated+Mat"
-  ]
+  "translated": "2/2",
+  "translate_errors": []
 }
