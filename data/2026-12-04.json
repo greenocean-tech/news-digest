@@ -1,8 +1,68 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:35:47.385682+08:00",
+  "generated_at": "2026-12-04T18:47:16.194067+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "5b974ba72a0b",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+      "published": "2026-12-04T02:34:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "Anthropic 在上市幾週後就快速進入納斯達克 100 指數",
+      "zh_summary": "Anthropic 的股價一直在上漲，指數納入對投資人來說是最新的好消息。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "e6928d919a04",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "CNBC Technology",
+      "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "published": "2026-12-04T10:35:14+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "《華爾街日報》報道 OpenAI 第四季營收疲軟，Neoclouds 和晶片股暴跌",
+      "zh_summary": "根據《華爾街日報》報道，ChatGPT 製造商 OpenAI 的第四季度內部收入目標未能實現，這可能會對 2027 年的 IPO 帶來壓力。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "31482c4ed485",
+      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+      "published": "2026-12-04T08:11:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "早期人工智慧投資者表示，英偉達的股票“有吸引力”，而且 SK 海力士不會走向市場所消化的崩盤",
+      "zh_summary": "儘管市場和投資者都出現了波動，姚明（Stephen Yiu）仍在他的藍鯨成長基金中押注人工智慧基礎設施股票。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "738188d05550",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+      "source": "Wired AI",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "published": "2026-12-04T10:30:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧生成的數學充滿了問題。人類正在嘗試用人工智慧來解決這個問題",
+      "zh_summary": "研究人員創建了一個名為 HumanLean 的系統，可以對人工智慧數學解決方案進行事實檢查，並確保它們易於人類理解。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "a27dc959c806",
       "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
@@ -94,21 +154,6 @@
       "tags": []
     },
     {
-      "id": "1e92f47ed2c3",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-      "source": "Ars Technica AI",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "published": "2026-12-03T21:38:30+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "人工智慧玩具教導孩子刀具和性知識後，亞馬遜收緊安全規則",
-      "zh_summary": "聊天機器人驅動的玩具在銷售前需要「預先批准」和內容過濾。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "a368a7e191a0",
       "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
       "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
@@ -150,51 +195,6 @@
       "importance": 3,
       "zh_title": "美光科技的股票現已被「買入」——高盛對晶片產業的更多新看漲評級",
       "zh_summary": "高盛分析師認為，美光科技的股價遭受了不公平的下跌，但他對希捷股價持更謹慎的看法。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "79ba6ee54a20",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge AI",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
-      "published": "2026-12-03T15:16:24+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "人工智慧加密風險警告後比特幣價格暴跌",
-      "zh_summary": "在亞馬遜、Anthropic、蘋果、Google、OpenAI、微軟、Cloudflare 和甲骨文宣布支援政府指導，在人工智慧安全風險未公開的情況下遷移到後量子密碼系統後，比特幣價格跌至兩年低點。週四，比特幣價格跌至 52,000 美元左右，",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "73df32e1d004",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "source": "The Verge AI",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-      "published": "2026-12-03T10:28:30+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Anthropic、OpenAI 等推動緊急升級至進階加密",
-      "zh_summary": "美國主要科技巨頭聯盟呼籲各組織在其係統中迅速採用先進的加密標準，支持美國政府針對人工智慧構成的不斷演變的威脅加強保護的指導。聯合聲明 - 由 Amazon、Anthropic、Apple、Cloudfl 發布",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "11c58269895b",
-      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-      "source": "CNBC Finance",
-      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "published": "2026-12-03T12:00:01+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "比特幣與人工智慧：資本的高風險競爭",
-      "zh_summary": "比特幣最新的熊市可能反映了華爾街正在發生的更廣泛的動態。",
       "why_it_matters": "",
       "tags": []
     },
@@ -245,6 +245,9 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "6/6",
-  "translate_errors": []
+  "translated": "4/4",
+  "translate_errors": [
+    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=ChatGPT-maker+Op",
+    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=AI-Generated+Mat"
+  ]
 }
