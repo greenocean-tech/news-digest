@@ -1,8 +1,23 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T11:59:24.013256+08:00",
+  "generated_at": "2026-12-06T17:30:23.719723+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "3143fbb39e40",
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "CNBC Technology",
+      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "published": "2026-12-06T06:00:01+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧正在改變工程學的繁重工作。這能幫助解決其技能短缺問題嗎？",
+      "zh_summary": "人工智慧、無人機和數位孿生等技術的日益使用正在改變工程行業。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "4e3a8ed43e49",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -94,21 +109,6 @@
       "tags": []
     },
     {
-      "id": "f131b82556d8",
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "published": "2026-12-05T22:00:00+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "黃仁勳在參議院的表現很能說明問題，但不是因為他的回答",
-      "zh_summary": "這個曾經被視為人工智慧主腦的人看起來灰暗、平凡、謙虛。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "b61a4d35d9dd",
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
@@ -124,6 +124,7 @@
       "tags": []
     }
   ],
-  "engine": "none",
+  "engine": "keyword + free translate",
+  "translated": "1/1",
   "translate_errors": []
 }
