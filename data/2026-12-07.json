@@ -1,8 +1,53 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T12:19:31.238564+08:00",
+  "generated_at": "2026-12-07T18:34:18.463534+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "0b3f815a67db",
+      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+      "source": "CNBC Technology",
+      "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+      "published": "2026-12-07T10:25:36+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "幣安聯合首席執行官否認迫在眉睫的量子風險，稱比特幣“接近底部”",
+      "zh_summary": "幣安聯合首席執行官理查德·滕（Richard Teng）週一對 CNBC 表示，對量子風險的擔憂是基於“毫無根據的謠言”，比特幣正接近底部。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "7025de684ded",
+      "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
+      "url": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Halle Berry is bidding farewell to the Hollywood Hills mansion she owned for 21 years after selling it for $10.5 million—just seven weeks after putting it on the market.",
+      "published": "2026-12-07T10:02:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "哈莉貝瑞 (Halle Berry) 在短短 7 週內以 1050 萬美元的價格出售了她在好萊塢山 (Hollywood Hills) 的長期豪宅",
+      "zh_summary": "哈莉貝瑞 (Halle Berry) 即將告別她在好萊塢山擁有了 21 年的豪宅，她以 1050 萬美元的價格將其出售——距離該豪宅上市僅七週。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "dc611c801604",
+      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+      "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "source": "CNBC Technology",
+      "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+      "published": "2026-12-07T03:54:38+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "哥倫比亞廣播公司 (CBS) 稱，司法部正在調查愛麗絲·黃 (Alice Huang) 涉嫌外國代理人的違規行為",
+      "zh_summary": "根據哥倫比亞廣播公司報道，美國司法部正在調查 Megaspeed 前高管 Alice Huang 可能涉嫌外國代理人違規行為。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "7e6dd98f875f",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -139,7 +184,8 @@
       "tags": []
     }
   ],
-  "engine": "none",
+  "engine": "keyword + free translate",
+  "translated": "3/3",
   "translate_errors": [],
   "earnings": {
     "week_start": "2026-12-07",
