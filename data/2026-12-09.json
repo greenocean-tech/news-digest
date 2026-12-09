@@ -1,8 +1,23 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:04:31.592881+08:00",
+  "generated_at": "2026-12-09T15:43:14.333095+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "6a41da00341f",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "source": "CNBC Technology",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "published": "2026-12-09T06:03:11+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "傑米戴蒙 (Jamie Dimon) 和大衛所羅門 (David Solomon) 將出席白宮人工智慧安全會議",
+      "zh_summary": "摩根大通、高盛和 IBM 的執行長將與 JD Vance 和 Jay Clayton 一起參加白宮人工智慧安全圓桌會議。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "506bb9b8105f",
       "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
@@ -90,21 +105,6 @@
       "importance": 3,
       "zh_title": "Google推出支援透明度和圖層的 Nano Banana 3 影像模型",
       "zh_summary": "新模型今天在Google的 Gemini 生態系統中推出。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "c2bbf368ec9d",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
-      "source": "TechCrunch AI",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "published": "2026-12-08T15:01:22+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "《紐約時報》起訴 SpaceXAI 涉嫌就其受版權保護的作品對 Grok 進行培訓",
-      "zh_summary": "《紐約時報》已經對 OpenAI、微軟和 Perplexity 提起了類似的訴訟。",
       "why_it_matters": "",
       "tags": []
     },
@@ -245,6 +245,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "16/16",
+  "translated": "1/1",
   "translate_errors": []
 }
