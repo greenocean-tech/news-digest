@@ -1,8 +1,53 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T19:06:47.760747+08:00",
+  "generated_at": "2026-12-11T20:04:20.450702+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "6777f57ec7a1",
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+      "published": "2026-12-11T11:51:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明了這一點。",
+      "zh_summary": "華爾街剛經歷了一個多月來最醜陋的一天。鷹派的聯準會開始掐斷人工智慧的債務生命線。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "1104d111ce57",
+      "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+      "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+      "published": "2026-12-11T11:24:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "股市因「買家罷工」而下滑，歷史顯示 95% 的勝率可能隨之而來",
+      "zh_summary": "Fundstrat 的 Tom Lee 表示，由於擔心人工智慧融資、鷹派聯準會、網路攻擊以及與 2018 年的相似情況，投資者對購買股票持謹慎態度。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "dcdad7fd8886",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "source": "CNBC Technology",
+      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "published": "2026-12-11T11:57:02+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "比爾蓋茲表示，隨著人工智慧的激增，網路攻擊將“每週發生”",
+      "zh_summary": "微軟聯合創辦人發出警告之際，越來越多科技業的領導者提出了人工智慧監管建議。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "fdcb2aed703a",
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -124,21 +169,6 @@
       "tags": []
     },
     {
-      "id": "6ea6e0d3bff1",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-      "source": "TechCrunch AI",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "published": "2026-12-10T16:39:55+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Instinct 將其 AI 代理引入 Google Messages，並提供 RCS 支持",
-      "zh_summary": "這款人工智慧助理正在透過與Google的合作夥伴關係擴大其影響範圍，用戶可以透過 RCS 與其進行交互，而無需下載新的應用程式。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "37942ef305d3",
       "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
       "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
@@ -165,36 +195,6 @@
       "importance": 3,
       "zh_title": "自黃仁勳回歸以來，Nvidia 市值已損失近 1 兆美元",
       "zh_summary": "這家晶片製造商的股價基本上抹去了其執行長復職後所取得的所有漲幅。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "4d17f9232c68",
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "source": "CNBC Technology",
-      "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-      "published": "2026-12-10T18:22:39+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "隨著聯準會升息，確認獲得 FDIC 批准建立自己的銀行",
-      "zh_summary": "Affirm 獲得 FDIC 批准建立自己的銀行，隨著利率上升，這家 BNPL 銀行可能會獲得更便宜的資金來源。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "263e403ca27c",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-      "source": "TechCrunch AI",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "published": "2026-12-11T00:55:42+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "英偉達的股價完全回吐了黃漲的漲幅",
-      "zh_summary": "11 月 23 日，黃仁勳受到了英雄式的歡迎。不到三週後，英偉達的股價幾乎回吐了隨之而來的所有漲幅。",
       "why_it_matters": "",
       "tags": []
     },
@@ -230,6 +230,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "13/13",
+  "translated": "3/3",
   "translate_errors": []
 }
