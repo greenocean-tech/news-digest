@@ -1,8 +1,23 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T19:27:00.090953+08:00",
+  "generated_at": "2026-12-12T20:20:56.808614+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "c4d283eb6713",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "published": "2026-12-12T12:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧粉絲電影不具備低成本前輩的人性魅力",
+      "zh_summary": "今年大多數大型人工智慧“電影”，例如《奧德修斯：隕落》，都只是電影大片的蒼白模仿。他們很草率，但你可以看到他們的創造者如何試圖模仿專業製作的知名功能的外觀和感覺。但最新的一系列人工智慧產品之一",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "b981da76d36a",
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -124,21 +139,6 @@
       "tags": []
     },
     {
-      "id": "f94172acd1ba",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-      "source": "TechCrunch AI",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "published": "2026-12-12T00:11:21+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Zoox聯合創始人的最新項目是變形送貨機器人",
-      "zh_summary": "由 Tim Kentley-Klay 共同創立的 Hyprlabs 公司表示，它致力於建立一種為客戶免除送貨費的商業模式。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "2dc2cab24af9",
       "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
       "url": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
@@ -185,8 +185,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "9/9",
-  "translate_errors": [
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=The+new+feature+"
-  ]
+  "translated": "1/1",
+  "translate_errors": []
 }
