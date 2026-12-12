@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:06:50.039488+08:00",
+  "headline": "",
+  "stories": [
+    {
+      "id": "02dd36861e3a",
+      "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+      "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Three corners of the market are showing surprising strength during the technology selloff",
+      "published": "2026-12-12T13:30:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "下一個股市贏家已經顯現。這是哪裡可以看。",
+      "zh_summary": "在技​​術拋售期間，市場的三個角落顯示出令人驚訝的實力",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "c30a29ff18af",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
+      "source": "Wired AI",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "published": "2026-12-12T13:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧安全風險已造成“危險之窗正在關閉”",
+      "zh_summary": "前 CISA 負責人 Jen Easterly 接受《連線》雜誌採訪，透露了她對這一充滿駭客、中斷和恐懼的時刻的看法。",
+      "why_it_matters": "",
+      "tags": []
+    }
+  ],
+  "engine": "keyword + free translate",
+  "translated": "2/2",
+  "translate_errors": []
+}
