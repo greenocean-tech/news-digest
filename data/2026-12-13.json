@@ -1,8 +1,53 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T18:00:20.215953+08:00",
+  "generated_at": "2026-12-13T23:04:38.383526+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "d159efe47ae9",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "source": "Wired AI",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "published": "2026-12-13T11:30:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "我嘗試了 Google 的 Nano Banana 3——人工智慧的編輯時代正式到來",
+      "zh_summary": "谷歌最新的圖像模型可讓您以外科手術般的精度調整照明、分離圖層和編輯文本，從而比以往更容易將合成調整當作真實的東西。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "f76bbfa3b29e",
+      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+      "published": "2026-12-13T14:00:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "市場擔心聯準會收緊政策將抑制經濟成長。這些指標表明它已經發生了。",
+      "zh_summary": "金融市場對美國經濟的韌性發出了幾個警訊。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "c003d38f0ebd",
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+      "published": "2026-12-13T15:00:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "美光今年可能超越英偉達，成為標準普爾 500 指數中利潤成長最快的公司。它的下一個重大考驗是在本週。",
+      "zh_summary": "在記憶體晶片供應持續緊縮的情況下，美光週四公佈季度業績。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "77fc56c4ac3c",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -109,36 +154,6 @@
       "tags": []
     },
     {
-      "id": "ee664cb86545",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "source": "TechCrunch AI",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "published": "2026-12-12T17:27:55+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "據報道 OpenAI 收入大幅放緩",
-      "zh_summary": "據報道，OpenAI 未能實現 11 月的大部分收入目標。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "02dd36861e3a",
-      "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
-      "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "summary": "Three corners of the market are showing surprising strength during the technology selloff",
-      "published": "2026-12-12T13:30:00+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "下一個股市贏家已經顯現。這是哪裡可以看。",
-      "zh_summary": "在技​​術拋售期間，市場的三個角落顯示出令人驚訝的實力",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "c30a29ff18af",
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
@@ -154,6 +169,7 @@
       "tags": []
     }
   ],
-  "engine": "none",
+  "engine": "keyword + free translate",
+  "translated": "3/3",
   "translate_errors": []
 }
