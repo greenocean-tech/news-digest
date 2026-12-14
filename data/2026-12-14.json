@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:41:41.717694+08:00",
+  "headline": "",
+  "stories": [
+    {
+      "id": "7a0b490271e6",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "source": "CNBC Technology",
+      "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+      "published": "2026-12-14T06:49:05+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "分析師表示，隨著同業大幅下調獲利預期，英偉達應該為晶片產業提供協助並下調指引",
+      "zh_summary": "英偉達將 2027 年營收成長預測從 75% 下調至 55% 至 60% 之間，可能會重新調整投資者的預期，並幫助晶片股觸底。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "009ee34a540f",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "source": "TechCrunch AI",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "published": "2026-12-13T19:33:17+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Claude用戶最大的訴求是AI安全",
+      "zh_summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用戶詢問了人工智慧如何影響他們的生活以及他們想從公司得到什麼。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "9d6963ef2fa2",
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+      "published": "2026-12-13T15:56:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "是什麼讓聯準會改變了對通膨的態度並開始強硬地談論升息",
+      "zh_summary": "為什麼在美國通膨持續高企一年多後，聯準會官員突然言論和行動如此激進？簡而言之，就是溢出效應。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "ecdd41d38bc7",
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "source": "CNBC Technology",
+      "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+      "published": "2026-12-14T07:36:31+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "微軟總裁警告缺乏公眾信任可能阻礙人工智慧創新",
+      "zh_summary": "微軟的布拉德史密斯敦促國會在人工智慧保障方面加快步伐，警告安全風險可能會損害公眾信任並阻礙創新。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "d62b67d03757",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "source": "CNBC Technology",
+      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "published": "2026-12-13T15:46:31+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Anthropic執行長Amodei表示人工智慧技術“不可預測”，行業領導者需要深切關注",
+      "zh_summary": "Anthropic 執行長 Dario Amodei 表示，晶片和軟體產業的人們，例如黃仁勳和馬克祖克柏，並不了解人工智慧系統的本質。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "cb95e8069a8e",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "source": "CNBC Technology",
+      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "published": "2026-12-13T14:50:37+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "什麼是神經語？為什麼微軟擔心人工智慧代理的溝通方式",
+      "zh_summary": "微軟最近對人工智慧風險不斷增加的警告包括使用一個術語來描述人工智慧發明的超越人類理解的語言：神經語。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "20e7485230e4",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "source": "TechCrunch AI",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "published": "2026-12-13T16:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "網路上流傳的人工智慧維京污水還有更多內容",
+      "zh_summary": "這些影片呼應了維京人風格的圖像，這些圖像縈繞在極右政治運動中。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "19c6a327d78a",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "source": "TechCrunch AI",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "published": "2026-12-13T15:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "研究人員發現俄羅斯方塊等電玩遊戲可以阻礙人工智慧網路攻擊",
+      "zh_summary": "研究人員發現了一種不尋常的工具，可以幫助應對日益增長的人工智慧網路攻擊威脅。",
+      "why_it_matters": "",
+      "tags": []
+    }
+  ],
+  "engine": "keyword + free translate",
+  "translated": "8/8",
+  "translate_errors": [],
+  "earnings": {
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-25",
+    "source": "Nasdaq",
+    "count": 1,
+    "days": [
+      {
+        "date": "2026-12-17",
+        "week": "本週",
+        "label": "12/17（四）",
+        "items": [
+          {
+            "date": "2026-12-17",
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
+            "time": "盤後",
+            "eps_forecast": "$38.01",
+            "market_cap": 803991260000.0,
+            "zh_name": "美光"
+          }
+        ]
+      }
+    ],
+    "none": [
+      "TSM",
+      "NVDA",
+      "AMD",
+      "SPCX",
+      "META",
+      "KLAC",
+      "AMAT",
+      "DELL",
+      "ARM",
+      "SKHY",
+      "SNDK"
+    ]
+  }
+}
