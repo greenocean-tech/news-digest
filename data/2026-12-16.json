@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:51:36.770595+08:00",
+  "headline": "",
+  "stories": [
+    {
+      "id": "dd7b1108263f",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
+      "published": "2026-12-15T16:30:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+      "zh_summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。相反，伽利略（Galileo）是由前微軟高管喬·貝爾菲奧裡（Joe Belfiore）和他的兒子亞歷山大（Alexander）開發的實驗性應用程序，旨在連接分散在各個平台上的聊天記錄，創建一個數據庫",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "a06404bd8c75",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
+      "published": "2026-12-15T16:46:04+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
+      "zh_summary": "維基百科的非營利組織維基媒體基金會在一篇部落格文章中表示，由於 RAM 和其他組件的持續短缺，價格上漲使其硬體成本在過去一年中增加了兩倍。現在每年的硬體採購成本為 1,300 萬美元，比去年的 4 至 500 萬美元有所增加",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "09806c3bbf61",
+      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "published": "2026-12-15T16:25:00+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "就你的年齡而言，你富有嗎？以下是您的淨資產，可讓您躋身同年齡層前 10% 之列。",
+      "zh_summary": "目前經濟對許多美國年輕人來說很困難，但隨著時間的推移，他們仍然可以提升淨資產。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "ee0c297df332",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+      "published": "2026-12-15T16:03:16+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "Public的新交易平台是圍繞人工智慧建構的",
+      "zh_summary": "數位經紀公司 Public 正在推出內建人工智慧功能的新交易平台的候補名單。該平台名為 Public Pro，允許交易者與人工智慧助理對話，以拉動股票和顯示趨勢指標，以及創建自訂交易工具。在共享的範例中",
+      "why_it_matters": "",
+      "tags": []
+    }
+  ],
+  "engine": "keyword + free translate",
+  "translated": "4/4",
+  "translate_errors": []
+}
