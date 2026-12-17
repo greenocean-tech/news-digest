@@ -1,8 +1,23 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T09:54:01.400436+08:00",
+  "generated_at": "2026-12-17T11:17:53.776965+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "4f1457e28784",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "source": "CNBC Technology",
+      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "published": "2026-12-17T01:22:57+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "微軟和亞馬遜加入川普自願人工智慧安全協議",
+      "zh_summary": "亞馬遜和微軟與其他六家科技公司一起簽署了一項白宮協議，要求建立內部人工智慧安全團隊、獨立審計和董事會監督。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "c8e5bc1811e8",
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -105,21 +120,6 @@
       "importance": 3,
       "zh_title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
       "zh_summary": "谷歌將限制一小部分合作夥伴使用鈦金，並將透過其收購的網路安全公司向客戶提供其功能。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "d3376d7163b3",
-      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-      "source": "CNBC Technology",
-      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-      "published": "2026-12-16T23:11:24+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片",
-      "zh_summary": "在黃仁勳醜聞發生後，英偉達已經面臨國會對其人工智慧晶片分銷和銷售的質疑。",
       "why_it_matters": "",
       "tags": []
     },
@@ -245,6 +245,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "16/16",
+  "translated": "1/1",
   "translate_errors": []
 }
