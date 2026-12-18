@@ -1,8 +1,38 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T08:57:53.653884+08:00",
+  "generated_at": "2026-12-18T10:24:56.091084+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "51ece29d8d93",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "published": "2026-12-18T02:01:55+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Meta 的大型人工智慧資料中心正在考驗國會的新許可法",
+      "zh_summary": "為了為 Meta 在路易斯安那州農村地區規劃的資料中心供電，當地公用事業公司 Entergy 希望建造七座新的燃氣發電廠。這是一個令人震驚的例子，說明當公用事業公司試圖收回建造新基礎設施的成本時，耗能的人工智慧如何讓附近居民承擔更高的電費",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "34127d6aefbd",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "source": "TechCrunch AI",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "published": "2026-12-18T01:32:25+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Thinking Machines 在首次展示大約七個月後推出了其實時人工智慧模型的有限預覽版",
+      "zh_summary": "經過坎坷的一年後，Murati 的 Thinking Machines 取得了一場小而實實在在的勝利——據稱即將推出的實時人工智慧模型。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "3060722bed56",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -139,36 +169,6 @@
       "tags": []
     },
     {
-      "id": "65e6816bf0c9",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
-      "source": "TechCrunch AI",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "published": "2026-12-17T22:16:36+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "訴訟稱，格羅克向一名輸光積蓄的男子提供自殺建議",
-      "zh_summary": "一項不當交易訴訟稱，該聊天機器人據稱鼓勵一名 27 歲的兩個孩子的父親每天賭博，然後讓他輕鬆繞過自殺討論的護欄。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "8a4652cd885b",
-      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-      "published": "2026-12-17T21:44:00+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "英偉達股價錄得自黃仁勳重返執行長之日以來的最大漲幅",
-      "zh_summary": "英偉達的股價因新的 Anthropic 晶片交易的報導以及半導體行業的普遍熱情而上漲。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "20f7552e71c2",
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
@@ -200,9 +200,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "13/13",
-  "translate_errors": [
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=A+major+semicond",
-    "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d"
-  ]
+  "translated": "2/2",
+  "translate_errors": []
 }
