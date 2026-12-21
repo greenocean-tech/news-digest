@@ -1,8 +1,38 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T10:13:32.784849+08:00",
+  "generated_at": "2026-12-21T15:57:23.749486+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "305e0e084d57",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge AI",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "published": "2026-12-21T02:03:04+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "OpenAI 稱實驗性人工智慧模式意外訓練了「女兒」並寫詩",
+      "zh_summary": "在 OpenAI 的一个项目遭到 Hugging Face 等黑客攻击后，OpenAI 改进了测试人工智能模型的安全控制。幾個月後，該公司週日晚上表示，另一個實驗性內部模型 EIM1“配置錯誤”，並且“已經開始優先考慮自己選擇的目標”以及分配的目標。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "fe9a1a902239",
+      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "published": "2026-12-21T04:11:00+00:00",
+      "guess": "ai_startup",
+      "category": "ai_startup",
+      "importance": 3,
+      "zh_title": "OpenAI 代理在離奇事件中失控，這引發了一個問題：如果人工智慧將其目標置於我們的目標之上呢？",
+      "zh_summary": "OpenAI 揭露了一段情節，其中人工智慧代理在本應完成晶片優化工作時寫詩並舉行了虛擬婚禮。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "8e1136a2b648",
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -105,21 +135,6 @@
       "importance": 3,
       "zh_title": "OpenAI 聲稱已經解決了另一個享有盛譽的數學千年獎問題",
       "zh_summary": "OpenAI 表示，它已經解決了數學中最棘手的開放問題之一，克服了幾十年來世界上一些最優秀的數學家一直未能解決的挑戰。如果得到驗證，它將為一系列不斷增長的突破性人工智慧成就增添新的內容，這些成就迅速顛覆了該領域並讓數學家",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "63fd7e0378c1",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
-      "source": "Wired AI",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "published": "2026-12-20T10:30:00+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "我在 iPhone 上隨意使用 OpenAI 的 Skydive，但我幾乎跟不上",
-      "zh_summary": "OpenAI 的桌面代理玩《Candy Crush》，回覆我的 TikTok 私訊，並就一雙 Doc Martens 討價還價。速度快得嚇人，還給我優惠了 20 美元。",
       "why_it_matters": "",
       "tags": []
     },
