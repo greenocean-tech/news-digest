@@ -1,8 +1,23 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T11:57:15.168996+08:00",
+  "generated_at": "2026-12-22T16:00:17.260596+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "6fd435539b5c",
+      "title": "SAP looks to play catchup in AI with Pigment purchase",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "source": "CNBC Technology",
+      "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+      "published": "2026-12-22T07:34:33+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "SAP 透過收購 Pigment，力圖在人工智慧領域迎頭趕上",
+      "zh_summary": "在斥資數百億美元建立雲端產品組合後，SAP 現在正大舉投資，試圖在人工智慧領域發揮更大的作用。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "050256b2c82c",
       "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
@@ -94,21 +109,6 @@
       "tags": []
     },
     {
-      "id": "ca72581ccdc9",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
-      "source": "MIT Technology Review AI",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-      "published": "2026-12-21T19:26:41+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "為什麼生物學家感覺到人工智慧前方思考",
-      "zh_summary": "這個故事最初出現在我們關於人工智慧的每週通訊《演算法》中。若要先在您的收件匣中收到此類報道，請在此註冊。上週四，Anthropic 發布了 250 多個科學猜想（未經證實的假設），涉及從鯊魚基因到自體免疫疾病等各個方面。它生成了",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "acb03d389f92",
       "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
       "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
@@ -184,6 +184,10 @@
       "tags": []
     }
   ],
-  "engine": "none",
-  "translate_errors": []
+  "engine": "keyword + free translate",
+  "translated": "1/1",
+  "translate_errors": [
+    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://translate.googleapis.com/translate_a/single%3Fclient%",
+    "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d"
+  ]
 }
