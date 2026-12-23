@@ -1,8 +1,38 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T11:22:36.466677+08:00",
+  "generated_at": "2026-12-23T15:54:45.857592+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "7b2dcbb0e885",
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "source": "CNBC Technology",
+      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+      "published": "2026-12-23T06:00:01+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "英偉達2026年700億美元的投資狂潮加深了AI公司對晶片製造商的依賴",
+      "zh_summary": "這家晶片巨頭被賦予「人工智慧中央銀行」的綽號。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "b456025ce591",
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "source": "CNBC Technology",
+      "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "published": "2026-12-23T04:45:19+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "專家表示，OpenAI 的「婚禮」報告顯示了人工智慧人性化的風險",
+      "zh_summary": "專家表示，人性化的人工智慧可以塑造人們對它的信任程度，並掩蓋誰設定了它的限制，監督了它的使用，並在出現問題時提供解決方案。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "ebc48cc9bf58",
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -94,36 +124,6 @@
       "tags": []
     },
     {
-      "id": "17308d4c212a",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge AI",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
-      "published": "2026-12-22T19:43:10+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "數學家挑戰 OpenAI 公開其收據",
-      "zh_summary": "OpenAI 和 Anthropic 聲稱已解決世界上一些最棘手的數學問題。但他們似乎不願遵守該領域的基本法則——「展示你的工作成果」，這是任何認真的從業人員都應該知道的基本步驟，甚至似乎連正式宣布他們的發現都放棄了。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "94a365408135",
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
-      "source": "Wired AI",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "published": "2026-12-22T18:00:43+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Anthropic 的新開源修補程式報告有好消息也有壞消息",
-      "zh_summary": "Anthropic 的 Claude 在為軟體漏洞撰寫合適的修補程式方面越來越出色，而不僅僅是發現錯誤。但最新數據顯示，防禦者仍被漏洞弄得焦頭爛額。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "389c9d3140bb",
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
       "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
@@ -169,10 +169,7 @@
       "tags": []
     }
   ],
-  "engine": "none",
-  "translate_errors": [
-    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=OpenAI+and+Anthropic",
-    "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d",
-    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=Following+a+barrage+"
-  ]
+  "engine": "keyword + free translate",
+  "translated": "2/2",
+  "translate_errors": []
 }
