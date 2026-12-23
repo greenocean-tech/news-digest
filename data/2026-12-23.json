@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T09:41:48.097872+08:00",
+  "generated_at": "2026-12-23T11:22:36.466677+08:00",
   "headline": "",
   "stories": [
     {
@@ -13,8 +13,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-      "zh_summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+      "zh_title": "OpenAI 和 Anthropic 在年底推出了大量模型，為混亂的 2027 年奠定了基礎。",
+      "zh_summary": "在年底一連串的網路恐慌之後，兩家領先的 AI 模型公司加快了模型發布的步伐。",
       "why_it_matters": "",
       "tags": []
     },
@@ -28,8 +28,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "zh_summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "zh_title": "Anthropic 的研究似乎緩和了量子電腦的擔憂，比特幣隨即反彈",
+      "zh_summary": "Claude 背後公司的研究結果似乎緩和了投資者的擔憂，即人工智慧的進步可能導致比特幣網路容易受到駭客攻擊。",
       "why_it_matters": "",
       "tags": []
     },
@@ -43,8 +43,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "zh_summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "zh_title": "吉姆·克萊默 (Jim Cramer) 表示，這 5 檔股票將是送給孩子們的絕佳聖誕禮物",
+      "zh_summary": "CNBC 的 Jim Cramer 推薦了五檔值得在今年聖誕節為孩子買入並長期持有的股票：SpaceX、Anthropic、禮來 (Eli Lilly)、亞馬遜 (Amazon) 和蘋果 (Apple)。",
       "why_it_matters": "",
       "tags": []
     },
@@ -58,8 +58,8 @@
       "guess": "ai_startup",
       "category": "ai_startup",
       "importance": 3,
-      "zh_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "zh_summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "zh_title": "Friend 的 AI 吊飾現在可以幫忙跑腿，每月費用高達 999 美元",
+      "zh_summary": "隨著這家新創公司轉向採用高級訂閱模式，AI 伴侶正在新增網頁瀏覽和購物功能。",
       "why_it_matters": "",
       "tags": []
     },
@@ -73,8 +73,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "zh_summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "zh_title": "讓你的繆斯女神與我的繆斯女神聊聊，我們會在行事曆上安排時間。",
+      "zh_summary": "Meta 對社群網路未來的願景，包括讓您的 AI 代理人與您的親朋好友建立聯繫。",
       "why_it_matters": "",
       "tags": []
     },
@@ -88,8 +88,8 @@
       "guess": "ai_startup",
       "category": "ai_startup",
       "importance": 3,
-      "zh_title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-      "zh_summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
+      "zh_title": "SpaceX 實現了其「聖杯」——華爾街應該多加留意",
+      "zh_summary": "雖然 SpaceX 的估值目前主要受人工智慧發展的影響，但一位分析師表示，該公司最近在火箭技術方面的成就也很重要，因為這為更頻繁的發射奠定了基礎。",
       "why_it_matters": "",
       "tags": []
     },
@@ -103,8 +103,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Mathematicians challenge OpenAI to show its receipts",
-      "zh_summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
+      "zh_title": "數學家挑戰 OpenAI 公開其收據",
+      "zh_summary": "OpenAI 和 Anthropic 聲稱已解決世界上一些最棘手的數學問題。但他們似乎不願遵守該領域的基本法則——「展示你的工作成果」，這是任何認真的從業人員都應該知道的基本步驟，甚至似乎連正式宣布他們的發現都放棄了。",
       "why_it_matters": "",
       "tags": []
     },
@@ -118,8 +118,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "zh_summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "zh_title": "Anthropic 的新開源修補程式報告有好消息也有壞消息",
+      "zh_summary": "Anthropic 的 Claude 在為軟體漏洞撰寫合適的修補程式方面越來越出色，而不僅僅是發現錯誤。但最新數據顯示，防禦者仍被漏洞弄得焦頭爛額。",
       "why_it_matters": "",
       "tags": []
     },
@@ -133,8 +133,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "zh_summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "zh_title": "《晶片與科學法案》通過後，輝達 (Nvidia) 及其他晶片股應聲下跌。中國的下一步棋是個大問題。",
+      "zh_summary": "分析人士認為，中國可能會先觀望美國及其盟友執行該規則的嚴格程度，再決定是否採取報復行動。",
       "why_it_matters": "",
       "tags": []
     },
@@ -148,8 +148,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "zh_summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "zh_title": "眾議院通過加強人工智慧出口管制的法案後，晶片股應聲下跌",
+      "zh_summary": "ASML 警告，美國立法可能會限制其在中國維修晶片製造設備的能力，加劇晶片短缺並促使中國尋找替代方案。",
       "why_it_matters": "",
       "tags": []
     },
@@ -163,19 +163,16 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-      "zh_summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+      "zh_title": "為什麼吉姆·克萊默 (Jim Cramer) 開始對持有伊隆·馬斯克 (Elon Musk) 的 SpaceX 股份產生興趣？",
+      "zh_summary": "Jim 認為 SpaceX 越來越有吸引力，因為其一些曾經被視為投機性的成長機會正在轉變為具有獲利潛力的實際業務。",
       "why_it_matters": "",
       "tags": []
     }
   ],
-  "engine": "keyword + free translate",
-  "translated": "0/11",
+  "engine": "none",
   "translate_errors": [
     "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=OpenAI+and+Anthropic",
     "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d",
-    "mymemory: HTTPError: 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net/get?q=OpenAI+and+Anthropic+end+year+with+dizzying+number+of+model+rol",
-    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=Following+a+barrage+",
-    "mymemory: HTTPError: 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net/get?q=Following+a+barrage+of+cyber+scares+late+in+the+year%2C+the+two"
+    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=Following+a+barrage+"
   ]
 }
