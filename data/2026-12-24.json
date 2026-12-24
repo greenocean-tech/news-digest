@@ -1,8 +1,53 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T11:21:12.741055+08:00",
+  "generated_at": "2026-12-24T15:55:23.469075+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "8695fe737934",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC Technology",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "published": "2026-12-24T06:41:17+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "從 KOSPI 繁榮到韓國流行人工智慧：該技術如何在 2026 年重塑韓國",
+      "zh_summary": "韓國的人工智慧熱潮重塑了晶片工人的薪酬，吸引了學生攻讀半導體學位，並將人工智慧帶入公共服務和流行文化。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "6e6d2ee5b509",
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "source": "CNBC Technology",
+      "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "published": "2026-12-24T06:00:02+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧正在加速網路攻擊——專家警告 2027 年將造成更多損失",
+      "zh_summary": "2026 年，人工智慧幫助攻擊者更快行動。網路安全專家警告說，2027 年將面臨更嚴峻的考驗。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "c5422d67a938",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "source": "TechCrunch AI",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "published": "2026-12-23T18:12:10+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Palo Alto Networks 收購 Terra Security 以應對人工智慧安全威脅",
+      "zh_summary": "Palo Alto Networks 表示，此次購買將有助於組織在人工智慧攻擊者利用這些漏洞之前修補安全漏洞。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "56eddcc7f89b",
       "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
@@ -49,21 +94,6 @@
       "tags": []
     },
     {
-      "id": "df208f251aef",
-      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "source": "CNBC Technology",
-      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "published": "2026-12-23T21:37:12+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Altimeter 的郭士納在股價「便宜得不容忽視」後重新買入 Nvidia 和 CoreWeave",
-      "zh_summary": "布拉德·格斯特納 (Brad Gerstner) 在 5 月削減了公司在人工智慧領域的投資後，表示 Nvidia 和 CoreWeave 的大幅拋售使得這些股票變得便宜。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "0e5f33dd6de8",
       "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
       "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
@@ -90,36 +120,6 @@
       "importance": 3,
       "zh_title": "由於升息、量子擔憂挑戰機構需求，比特幣的四年週期將在 2027 年面臨重大考驗",
       "zh_summary": "比特幣的四年周期將在 2027 年面臨考驗，投資者權衡可能的反彈、押注聯準會升息以及對量子計算的擔憂。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "7961b417b7e5",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "source": "TechCrunch AI",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "published": "2026-12-23T18:51:10+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
-      "zh_summary": "據員工和前沿實驗室獨立研究人員的兩份新報告稱，Anthropic 是第一家上市的人工智慧公司，由數萬名代理人運營，而人類正在努力追趕。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "73954d672491",
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-      "source": "CNBC Technology",
-      "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-      "published": "2026-12-23T17:10:38+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "ASML 計劃遊說反對針對 Nvidia 的美國 AI 晶片法案",
-      "zh_summary": "阿斯麥正在抵制美國立法，該立法可能限制其在中國銷售和維修某些晶片製造機的能力。",
       "why_it_matters": "",
       "tags": []
     },
@@ -185,8 +185,6 @@
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "1/1",
-  "translate_errors": [
-    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=As+a+new+Congres"
-  ]
+  "translated": "3/3",
+  "translate_errors": []
 }
