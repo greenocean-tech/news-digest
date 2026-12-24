@@ -1,8 +1,23 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T09:48:20.539304+08:00",
+  "generated_at": "2026-12-24T11:21:12.741055+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "56eddcc7f89b",
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+      "published": "2026-12-24T02:52:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "山姆·奧特曼在提出新的聯邦護欄時警告說，人工智慧正變得比人類更聰明",
+      "zh_summary": "隨著新國會準備接任，OpenAI 執行長概述了他對聯邦機構的願景，「必須限制人工智慧與人類的智慧程度」。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "ae6e3febd3db",
       "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -13,8 +28,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-      "zh_summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "zh_title": "AI進入語音時代，OpenAI、Anthropic、Meta爭奪用戶",
+      "zh_summary": "人工智慧開發人員押注他們可以讓用戶和企業相信他們的新語音功能值得付費。",
       "why_it_matters": "",
       "tags": []
     },
@@ -28,8 +43,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Claude is refusing to do a ton of math now",
-      "zh_summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
+      "zh_title": "克勞德現在拒絕做大量數學題",
+      "zh_summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是其公開發布的兩個最聰明、最強大的人工智慧模型。顯然，他們的能力如此之強，以至於公司不得不扼殺他們。 Anthropic 阻止了 Claude 幫助預訓練新的人工智慧模型，而我",
       "why_it_matters": "",
       "tags": []
     },
@@ -43,8 +58,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "zh_summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "zh_title": "Altimeter 的郭士納在股價「便宜得不容忽視」後重新買入 Nvidia 和 CoreWeave",
+      "zh_summary": "布拉德·格斯特納 (Brad Gerstner) 在 5 月削減了公司在人工智慧領域的投資後，表示 Nvidia 和 CoreWeave 的大幅拋售使得這些股票變得便宜。",
       "why_it_matters": "",
       "tags": []
     },
@@ -58,8 +73,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-      "zh_summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+      "zh_title": "平安夜明天股市會提早收盤嗎？聖誕節那天哪裡開門？",
+      "zh_summary": "美國股市將於下午 1 點提前收盤。週四東部時間，週五聖誕節期間休息。銀行和郵件遞送也將受到影響。",
       "why_it_matters": "",
       "tags": []
     },
@@ -73,8 +88,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "zh_summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "zh_title": "由於升息、量子擔憂挑戰機構需求，比特幣的四年週期將在 2027 年面臨重大考驗",
+      "zh_summary": "比特幣的四年周期將在 2027 年面臨考驗，投資者權衡可能的反彈、押注聯準會升息以及對量子計算的擔憂。",
       "why_it_matters": "",
       "tags": []
     },
@@ -88,8 +103,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "zh_summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "zh_title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
+      "zh_summary": "據員工和前沿實驗室獨立研究人員的兩份新報告稱，Anthropic 是第一家上市的人工智慧公司，由數萬名代理人運營，而人類正在努力追趕。",
       "why_it_matters": "",
       "tags": []
     },
@@ -103,23 +118,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "zh_summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "57dfb3160acb",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge AI",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-      "published": "2026-12-23T16:07:21+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "zh_summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
+      "zh_title": "ASML 計劃遊說反對針對 Nvidia 的美國 AI 晶片法案",
+      "zh_summary": "阿斯麥正在抵制美國立法，該立法可能限制其在中國銷售和維修某些晶片製造機的能力。",
       "why_it_matters": "",
       "tags": []
     },
@@ -133,8 +133,8 @@
       "guess": "ai_startup",
       "category": "ai_startup",
       "importance": 3,
-      "zh_title": "Friend’s AI pendant is now $999 per month",
-      "zh_summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
+      "zh_title": "朋友的 AI 吊墜現在每月 999 美元",
+      "zh_summary": "考慮到人工智慧穿戴裝置及其訂閱服務的小眾吸引力，其價格並不便宜，但 Friend——這家新創公司因在紐約地鐵各處張貼 11,000 個廣告來推銷其人工智慧陪伴吊墜而聞名——正在為昂貴的設備設定新的標準。 Friend 現在已被重新設計為「much m",
       "why_it_matters": "",
       "tags": []
     },
@@ -148,8 +148,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "zh_summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+      "zh_title": "隨著川普將農業法案簽署為法律，雜貨股受到提振",
+      "zh_summary": "唐納德·川普總統簽署的一項為期五年的農業法案看起來可能會對雜貨連鎖店和其他食品零售商有所幫助，因為它推遲了將更多補充營養援助計劃的成本推給各州的計劃。",
       "why_it_matters": "",
       "tags": []
     },
@@ -163,8 +163,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "zh_summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
+      "zh_title": "分析師預測 2027 年 Anthropic 股價將上漲 10%",
+      "zh_summary": "這家人工智慧公司估值重回2兆美元",
       "why_it_matters": "",
       "tags": []
     },
@@ -178,18 +178,15 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "zh_summary": "Mike Khouw breaks down an options trade in Chewy.",
+      "zh_title": "該消費股剛剛經歷了巨大的動力轉變。如何從這裡進行交易",
+      "zh_summary": "Mike Khouw 在 Chewy 分析了一項選擇權交易。",
       "why_it_matters": "",
       "tags": []
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "0/12",
+  "translated": "1/1",
   "translate_errors": [
-    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://translate.googleapis.com/translate_a/single%3Fclient%",
-    "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d",
-    "mymemory: HTTPError: 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net/get?q=AI+enters+its+voice+era+as+OpenAI%2C+Anthropic+and+Meta+vie+to+",
-    "mymemory: HTTPError: 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net/get?q=AI+developers+are+betting+they+can+convince+users+and+businesse"
+    "gtx: HTTPError: 500 Server Error: Internal Server Error for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=As+a+new+Congres"
   ]
 }
