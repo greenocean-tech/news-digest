@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T09:38:03.730246+08:00",
+  "headline": "",
+  "stories": [
+    {
+      "id": "d5444169b69d",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Technology",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "published": "2026-12-25T12:00:01+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "人工智慧正在加速網路攻擊。劇本看起來很熟悉",
+      "zh_summary": "人工智慧正在改變網路安全專家的遊戲規則，但駭客仍在使用熟悉的闖入策略。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "c29ce0efef08",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch AI",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "published": "2026-12-25T23:25:29+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "2026 年是人工智慧放棄步伐成為流行的一年",
+      "zh_summary": "忘記憤怒退出吧——人工智慧研究人員因擔心發展速度超過了安全性而放棄了步伐，這加劇了監管的推動，這可能會重塑 2027 年及以後超級智慧的競賽。",
+      "why_it_matters": "",
+      "tags": []
+    }
+  ],
+  "engine": "keyword + free translate",
+  "translated": "2/2",
+  "translate_errors": []
+}
