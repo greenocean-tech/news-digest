@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:00:22.071482+08:00",
+  "headline": "",
+  "stories": [
+    {
+      "id": "f5dc897b4abc",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "source": "Wired AI",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "published": "2026-12-26T10:30:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Google Gemini AI Gems 正在成為技能，並且免費供所有人使用",
+      "zh_summary": "即使您沒有使用付費 Gemini 套餐，也可以提升您的 AI 互動等級。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "2092fb8ff2d6",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "source": "Wired AI",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "published": "2026-12-26T10:00:00+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "您現在需要更頻繁地更新手機",
+      "zh_summary": "由於人工智慧工具加速了軟體缺陷的發現，蘋果、谷歌和其他行動作業系統製造商正在改變其更新的性質。公平警告：這可能會變得更煩人。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "91b43cc492d4",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch AI",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "published": "2026-12-26T21:30:32+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
+      "zh_summary": "今年秋天，在一次價值 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，據報道北韓駭客已經入侵了該加密貨幣交易所至少 5 名工作人員的電腦。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "fc0b80cb7d7c",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch AI",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "published": "2026-12-26T18:25:12+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "研究發現，當用戶拒絕時，人工智慧聊天機器人會放棄安全的醫療建議",
+      "zh_summary": "一項新的研究表明，雖然人工智慧聊天機器人在第一次被詢問時可以提供可靠的醫療建議，但面對用戶的抵制，它們通常會放棄這些建議。",
+      "why_it_matters": "",
+      "tags": []
+    }
+  ],
+  "engine": "keyword + free translate",
+  "translated": "4/4",
+  "translate_errors": []
+}
