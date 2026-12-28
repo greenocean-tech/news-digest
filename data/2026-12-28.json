@@ -1,8 +1,23 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T09:36:39.776401+08:00",
+  "generated_at": "2026-12-28T10:53:35.530270+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "3c7ecbbeb993",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC Finance",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "published": "2026-12-28T02:29:02+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "川普稱聯準會是美國“最危險的敵人”，呼籲降低利率",
+      "zh_summary": "川普：“美聯儲，而不是中國、俄羅斯或其他任何人，是我們國家最大、最危險的敵人”",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "ee7dbe586347",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -13,8 +28,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "zh_summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "zh_title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+      "zh_summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
       "why_it_matters": "",
       "tags": []
     },
@@ -28,8 +43,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "zh_summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "zh_title": "股市尚未見底。這就是我無論如何都要買的原因。",
+      "zh_summary": "為什麼我在 VIX 飆升至 30 以上時買入股票，即使警告信號表明未來還會有更多下行空間",
       "why_it_matters": "",
       "tags": []
     },
@@ -43,8 +58,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "zh_summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "zh_title": "為什麼歷史賦予股市2027年再次上漲的機會為74.1%",
+      "zh_summary": "投資人常犯下「賭徒謬誤」。但賠率的實際運作方式是這樣的。",
       "why_it_matters": "",
       "tags": []
     },
@@ -58,8 +73,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "It’s Official. I’m a Widget Guy Now",
-      "zh_summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "zh_title": "這是官方的。我現在是一個小部件人",
+      "zh_summary": "在我使用 Anthropic 的 Claude 生成多個個性化小部件後，我的智慧型手機感覺不再像一堆應用程序，而更像是我自己的空間。",
       "why_it_matters": "",
       "tags": []
     },
@@ -73,8 +88,8 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Asia-Pacific ends 2026 on high cyber alert",
-      "zh_summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "zh_title": "亞太地區 2026 年結束時保持高度網路警惕",
+      "zh_summary": "亞洲在 2026 年結束時處於高度網路戒備狀態，因為疑似人工智慧輔助攻擊襲擊了中國的支付行業，一系列資料外洩事件使該地區數百萬人的個人資訊面臨風險。",
       "why_it_matters": "",
       "tags": []
     },
@@ -88,8 +103,8 @@
       "guess": "finance",
       "category": "finance",
       "importance": 3,
-      "zh_title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "zh_summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "zh_title": "聖誕老人集會的希望與晶片出口的擔憂相衝突。我們如何定位我們的投資組合",
+      "zh_summary": "華爾街希望聖誕老人能帶來年終集會，因為我們將繼續尋找科技以外的機會。",
       "why_it_matters": "",
       "tags": []
     },
@@ -103,19 +118,13 @@
       "guess": "ai_company",
       "category": "ai_company",
       "importance": 3,
-      "zh_title": "Vibe Printing Is the Future of Manufacturing",
-      "zh_summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "zh_title": "Vibe 列印是製造業的未來",
+      "zh_summary": "中國製造？不再。今年，一項新運動利用人工智慧聊天機器人和 3D 列印機在家中製作玩具、道具和家居用品。",
       "why_it_matters": "",
       "tags": []
     }
   ],
   "engine": "keyword + free translate",
-  "translated": "0/7",
-  "translate_errors": [
-    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=Google+says+it%E2%80",
-    "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per d",
-    "mymemory: HTTPError: 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net/get?q=Google+says+it%E2%80%99s+adding+guardrails+to+prevent+Gemini+fr",
-    "gtx: HTTPError: 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=It+can+be+a+fraught+",
-    "mymemory: HTTPError: 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net/get?q=It+can+be+a+fraught+decision+for+tech+companies+to+restrict+AI+"
-  ]
+  "translated": "1/1",
+  "translate_errors": []
 }
