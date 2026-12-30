@@ -1,8 +1,53 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T11:32:52.124437+08:00",
+  "generated_at": "2026-12-30T16:42:31.753073+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "007c0b3a811e",
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "source": "CNBC Technology",
+      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "published": "2026-12-30T06:44:35+00:00",
+      "guess": "finance",
+      "category": "finance",
+      "importance": 3,
+      "zh_title": "對 2027 年比特幣最大膽的預測是——從 25,000 美元到 150,000 美元",
+      "zh_summary": "許多評論員預計比特幣將在 2026 年創下新高，但由於安全擔憂和市場宏觀因素的影響，這一想法並未實現。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "6caf9a25f2a8",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC Technology",
+      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "published": "2026-12-30T06:23:11+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片",
+      "zh_summary": "根據 The Information 報導，甲骨文可以購買這些晶片並將其出租給 OpenAI。客製化處理器可以減少 OpenAI 對 Nvidia 推理的依賴。",
+      "why_it_matters": "",
+      "tags": []
+    },
+    {
+      "id": "e3fba8dc62d4",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "source": "CNBC Technology",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "published": "2026-12-30T04:37:33+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "Claude Desktop 隱私強烈反對考驗 Anthropic 的安全宣傳",
+      "zh_summary": "Anthropic 未公開的 Claude Desktop 測試收集了設備數據，促使一些用戶質疑該應用程式還可以存取哪些內容。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "e39d2f6c83ca",
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -139,21 +184,6 @@
       "tags": []
     },
     {
-      "id": "68a58c31ea24",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "source": "CNBC Technology",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "published": "2026-12-29T16:16:00+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "網路股票因 Alphabet 的人工智慧漏洞而上漲，此外，我們對 Anthropic、SpaceX 的下一步行動",
-      "zh_summary": "投資俱樂部在每個工作日上午 10:20（東部時間）舉行「晨會」。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
       "id": "55697b2014a8",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
@@ -165,21 +195,6 @@
       "importance": 3,
       "zh_title": "Nvidia 自 2023 年以來最大的新創公司押注，從人工智慧實驗室到機器人",
       "zh_summary": "在過去的幾年裡，英偉達利用其不斷膨脹的財富投資了 100 多家人工智慧新創公司。以下是這家半導體巨頭最大的投資。",
-      "why_it_matters": "",
-      "tags": []
-    },
-    {
-      "id": "711573dcb633",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge AI",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-      "published": "2026-12-29T11:11:29+00:00",
-      "guess": "ai_company",
-      "category": "ai_company",
-      "importance": 3,
-      "zh_title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
-      "zh_summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於悄悄收集有關某些用戶設備的信息，此前有人強烈反對將該檢查功能描述為「間諜軟體」。未公開的「Umber Finch」模組由中國開發商WildVariable發現，w",
       "why_it_matters": "",
       "tags": []
     },
@@ -212,23 +227,9 @@
       "zh_summary": "體育運動有助於推動 2026 年預測市場的成長。以下是法院和國會下一步可能採取的行動。",
       "why_it_matters": "",
       "tags": []
-    },
-    {
-      "id": "0c742d8bacd1",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge AI",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
-      "published": "2026-12-29T13:00:00+00:00",
-      "guess": "finance",
-      "category": "finance",
-      "importance": 3,
-      "zh_title": "國會大型科技計畫指南",
-      "zh_summary": "民主黨人在 2026 年中期選舉中談論了一場關於大型科技和人工智慧監管的大遊戲。到 1 月 3 日，他們將有機會將這些計劃付諸實施。这次选举的主要内容是有关问责制和负担能力的信息，其中一些与对人工智能数据中心的担忧有关",
-      "why_it_matters": "",
-      "tags": []
     }
   ],
-  "engine": "none",
+  "engine": "keyword + free translate",
+  "translated": "3/3",
   "translate_errors": []
 }
