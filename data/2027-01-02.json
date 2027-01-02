@@ -1,8 +1,23 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T11:31:55.342521+08:00",
+  "generated_at": "2027-01-02T16:33:45.867365+08:00",
   "headline": "",
   "stories": [
+    {
+      "id": "2e216d134c62",
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC Technology",
+      "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+      "published": "2027-01-02T05:01:01+00:00",
+      "guess": "ai_company",
+      "category": "ai_company",
+      "importance": 3,
+      "zh_title": "領域專家：產業經驗如何幫助您找到夢想的人工智慧工作",
+      "zh_summary": "人工智慧新創公司正在招募行業專業知識，而不僅僅是工程技能。",
+      "why_it_matters": "",
+      "tags": []
+    },
     {
       "id": "2a4c0f1be20f",
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -109,6 +124,7 @@
       "tags": []
     }
   ],
-  "engine": "none",
+  "engine": "keyword + free translate",
+  "translated": "1/1",
   "translate_errors": []
 }
